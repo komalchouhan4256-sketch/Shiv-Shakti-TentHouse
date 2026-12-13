@@ -1,0 +1,177 @@
+body {
+    background-image: url("shivshakti2.jpeg");
+}
+#mymenu
+{
+background-color:lightblue;
+color:white;
+text-align:right;
+}
+
+#mymenu ul li
+{
+display:inline-block;
+padding:10px;
+}
+
+#mymenu ul li:hover
+{
+background-color:red;
+}
+
+
+#mydata {
+    width: 750px;
+    min-height: 950px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: plum;
+    border: 1px solid black;
+}
+
+.bill {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    table-layout: fixed;
+}
+
+.bill td,
+.bill th {
+    border: 1px solid black;
+    padding: 5px;
+    overflow-wrap: break-word;
+}
+
+.bill tr {
+    height: 25px;
+}
+
+.ganesh {
+    font-size: 15px;
+    font-weight: bold;
+    padding: 8px !important;
+}
+
+h1 {
+    font-size: 30px;
+    margin: 8px 0;
+    white-space: nowrap;
+}
+
+h2 {
+    margin: 8px;
+}
+
+.district {
+    font-size: 13px;
+    margin: 8px;
+}
+
+.owner {
+    text-align:left;
+    font-size: 14px;
+    line-height: 25px;
+    padding-left: 15px !important;
+}
+
+.billnumber {
+    text-align: center;
+    font-size: 16px;
+}
+
+.billnumber h2 {
+    margin: 5px;
+}
+
+.section {
+    font-weight: bold;
+    background-color: grey;
+    padding: 8px !important;
+}
+
+.column {
+    background-color: #dddddd;
+}
+
+/* INPUT FIELDS */
+
+.bill input {
+    width: 95%;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* ITEM ROW HEIGHT HALF */
+
+#items td {
+    height: 17px;
+    padding: 3px;
+}
+
+#items input {
+    height: 20px;
+    font-size: 12px;
+    text-align: center;
+    padding: 1px;
+}
+
+/* REMOVE BUTTON SMALL */
+
+.remove {
+    padding: 3px 6px;
+    margin: 1px;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.right {
+    text-align: right;
+    font-weight: bold;
+}
+
+.thanks {
+    font-weight: bold;
+    padding: 15px !important;
+}
+
+button {
+    padding: 8px 15px;
+    margin: 8px;
+    cursor: pointer;
+}
+
+.B {
+    background: linear-gradient(orange, blue);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px 0;
+    border: none;
+}
+
+.B:hover {
+    background: linear-gradient(to right, green, blue);
+    border-radius: 0 30px;
+}
+
+@media print {
+
+    body {
+        background: white;
+    }
+
+    #mydata {
+        width: auto;
+        margin: 0;
+        padding: 5px;
+        border: none;
+    }
+
+    button {
+        display: none;
+    }
+}
